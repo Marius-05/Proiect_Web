@@ -1,0 +1,120 @@
+/* src/pages/LessonList.css */
+.lessons-page-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.lessons-container {
+  display: flex;
+  gap: 2.5rem;
+  flex-wrap: wrap;
+  justify-content: center;
+  margin-top: 2rem;
+}
+
+.lesson-card {
+  background-color: var(--card-bg);
+  padding: 2.5rem;
+  border-radius: var(--border-radius);
+  width: 360px;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.5);
+  border: 1px solid #333;
+  transition: var(--transition);
+  display: flex;
+  flex-direction: column;
+}
+
+.lesson-card:hover {
+  transform: translateY(-10px);
+  border-color: var(--primary-color);
+  box-shadow: 0 15px 40px rgba(245, 197, 24, 0.15);
+}
+
+.lesson-card-title {
+  color: var(--primary-color);
+  font-size: 1.5rem;
+  margin-bottom: 0.5rem;
+}
+
+.lesson-card-desc {
+  margin: 1rem 0 2rem 0;
+  color: var(--text-muted);
+  flex-grow: 1;
+}
+
+.btn-study {
+  background-color: transparent;
+  color: var(--primary-color);
+  border: 1px solid var(--primary-color);
+  padding: 0.8rem;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+
+.btn-study:hover {
+  background-color: var(--primary-color);
+  color: #111;
+}
+
+/* search si filtre */
+.filter-bar {
+  display: flex;
+  gap: 1.5rem;
+  width: 100%;
+  max-width: 800px;
+  justify-content: center;
+  flex-wrap: wrap;
+  padding: 0 1rem;
+}
+
+.search-input {
+  flex: 2;
+  min-width: 250px;
+  padding: 0.9rem 1.2rem;
+  border-radius: 8px;
+  border: 1px solid #444;
+  background-color: #151515;
+  color: #eee;
+  font-size: 1rem;
+  transition: var(--transition);
+}
+
+.search-input:focus {
+  outline: none;
+  border-color: var(--primary-color);
+  box-shadow: 0 0 10px rgba(245, 197, 24, 0.2);
+}
+
+.search-input::placeholder {
+  color: #888;
+}
+
+.epoch-select {
+  flex: 1;
+  min-width: 200px;
+  padding: 0.9rem 1.2rem;
+  border-radius: 8px;
+  border: 1px solid #444;
+  background-color: #151515;
+  color: #eee;
+  font-size: 1rem;
+  cursor: pointer;
+  transition: var(--transition);
+}
+
+.epoch-select:focus {
+  outline: none;
+  border-color: var(--primary-color);
+}
+
+/* responsive */
+@media (max-width: 420px) {
+  .lesson-card {
+    width: 100%;
+    padding: 1.5rem;
+  }
+  .filter-bar {
+    flex-direction: column;
+  }
+}

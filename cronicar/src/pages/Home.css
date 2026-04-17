@@ -1,0 +1,213 @@
+.home-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  min-height: 100vh;
+  padding-bottom: 5rem;
+  background: radial-gradient(circle at center, rgba(245, 197, 24, 0.03) 0%, transparent 70%);
+}
+
+.home-hero {
+  text-align: center;
+  padding: 8rem 2rem 5rem;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  animation: fadeIn 1s ease-out;
+}
+
+.home-title {
+  font-size: 5rem;
+  margin-bottom: 1rem;
+  color: var(--primary-color);
+  text-shadow: 0 10px 30px rgba(0, 0, 0, 0.5);
+  letter-spacing: 4px;
+}
+
+.home-subtitle {
+  font-size: 1.3rem;
+  color: var(--text-muted);
+  margin-bottom: 3.5rem;
+  max-width: 650px;
+  line-height: 1.6;
+}
+
+.home-subtitle strong {
+  color: var(--text-main);
+}
+
+.hero-buttons {
+  display: flex;
+  gap: 1.5rem;
+}
+
+/* butonul primar (aurit) */
+.btn-home-start {
+  padding: 1.2rem 2.5rem;
+  font-size: 1.1rem;
+  background-color: var(--primary-color);
+  color: #111;
+  border: none;
+  border-radius: 50px;
+  font-weight: 800;
+  text-transform: uppercase;
+  cursor: pointer;
+  transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+  box-shadow: 0 4px 20px rgba(245, 197, 24, 0.2);
+}
+
+.btn-home-start:hover {
+  transform: translateY(-5px) scale(1.05);
+  box-shadow: 0 12px 30px rgba(245, 197, 24, 0.4);
+}
+
+/* butonul secundar (transparent) */
+.btn-home-secondary {
+  padding: 1.2rem 2.5rem;
+  font-size: 1.1rem;
+  background-color: transparent;
+  color: var(--primary-color);
+  border: 2px solid var(--primary-color);
+  border-radius: 50px;
+  font-weight: 700;
+  text-transform: uppercase;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.btn-home-secondary:hover {
+  background-color: rgba(245, 197, 24, 0.05);
+  color: #ffcc00;
+  border-color: #ffcc00;
+}
+
+/* cardul cu features */
+.home-card {
+  background-color: var(--card-bg);
+  padding: 2rem 1.5rem;
+  border-radius: 16px;
+  box-shadow: 0 15px 50px rgba(0,0,0,0.5);
+  max-width: 750px; 
+  width: 95%; 
+  border: 1px solid #333;
+  margin-top: 2rem;
+}
+
+/* efect de lumina pe marginea cardului */
+.home-card::before {
+  content: "";
+  position: absolute;
+  top: 0; left: 0; right: 0;
+  height: 2px;
+  background: linear-gradient(90deg, transparent, var(--primary-color), transparent);
+}
+
+.home-features-title {
+  text-align: center;
+  margin-bottom: 2rem;
+  font-size: 1.8rem;
+  color: var(--text-main);
+}
+
+.text-carousel-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  min-height: 250px;
+}
+
+.feature-text-slide {
+  background-color: rgba(255, 255, 255, 0.03);
+  padding: 2rem 1.5rem; 
+  border-radius: 12px;
+  border: 1px solid rgba(255, 255, 255, 0.05);
+  display: flex;
+  flex-direction: column; 
+  align-items: center; 
+  text-align: center;
+  width: 100%;
+  max-width: 500px;
+  margin: 0 auto;
+  animation: fadeSlide 0.5s ease-out forwards;
+}
+
+.feature-image {
+  width: 90px;
+  height: 90px;
+  object-fit: contain;
+  margin-bottom: 1.2rem;
+  border-radius: 12px;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.3);
+  transition: transform 0.3s ease;
+}
+
+.feature-image:hover {
+  transform: scale(1.08);
+}
+
+@keyframes fadeSlide {
+  0% { opacity: 0; transform: translateY(15px); }
+  100% { opacity: 1; transform: translateY(0); }
+}
+
+.feature-icon-huge {
+  font-size: 2.8rem;
+  margin-bottom: 1rem;
+}
+
+/* puncte de navigare (dots) */
+.carousel-indicators {
+  display: flex;
+  justify-content: center;
+  gap: 1rem;
+  margin-top: 2.5rem;
+}
+
+.carousel-dot {
+  width: 12px;
+  height: 12px;
+  border-radius: 50%;
+  background-color: #444;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.carousel-dot.active {
+  background-color: var(--primary-color);
+  transform: scale(1.4);
+  box-shadow: 0 0 10px rgba(245, 197, 24, 0.5);
+}
+
+.carousel-dot:hover:not(.active) {
+  background-color: #888;
+}
+
+/* animatie la incarcare */
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(20px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+/* responsive */
+@media (max-width: 768px) {
+  .home-title { 
+    font-size: 2.8rem; 
+  }
+
+  .hero-buttons { 
+    flex-direction: column; 
+    width: 100%; 
+    gap: 1rem; 
+  }
+
+  .btn-home-start, .btn-home-secondary { 
+    width: 100%; 
+    padding: 1rem; 
+  }
+
+  .home-card {
+    padding: 2rem 1.5rem; 
+    width: 92%;
+  }
+}

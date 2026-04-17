@@ -1,0 +1,66 @@
+[
+    {
+        "id": "antichitate",
+        "titlu": "Imperiul Roman",
+        "descriere": "Descoperă secretele celui mai grandios imperiu eurasiatic: armata, cultura, inovațiile și gloria Romei.",
+        "continut": [
+            {
+                "text": "Imperiul Roman a fost unul dintre cele mai puternice și influente imperii din istoria lumii. Originile sale se pierd în legenda fondării Romei de către Romulus și Remus (753 î.Hr.). De la un mic oraș-stat aflat pe faimoasele șapte coline ale Latiumului, romanii și-au extins constant granițele.",
+                "imagini": ["/images/roman_empire_map.jpg"]
+            },
+            {
+                "text": "Faza republicană a fost marcată de conflicte titanice, printre care Războaiele Punice împotriva Cartaginei reprezintă un apogeu. După distrugerea Cartaginei, Roma a dominat Marea Mediterană, transformând-o într-un „Mare Nostrum” (Marea Noastră). Trecerea de la Republică la Imperiu a fost o perioadă sângeroasă, culminând cu asasinarea lui Iulius Cezar și victoria lui Octavianus Augustus.",
+                "imagini": ["/images/roman_empire_timeline.png"]
+            },
+            {
+                "text": "Inovând în arhitectură, drept și organizare militară, romanii au lăsat o moștenire impresionantă. Structuri precum Colosseumul, Panteonul și sute de kilometri de apeducte stau și astăzi în picioare ca dovezi ale ingineriei. Totuși, orice imperiu are un sfârșit. Decăderea a fost lentă, cauzată de instabilitate politică, crize economice masive, corupție și invaziile continue ale popoarelor migratoare. În anul 476 d.Hr., ultimul împărat roman de apus a fost înlăturat.",
+                "imagini": ["https://images.unsplash.com/photo-1552832230-c0197dd311b5?w=800&q=80"]
+            }
+        ],
+        "status": "approved",
+        "autor": "profesor@cronicar.ro",
+        "quiz": [
+            {
+                "intrebare": "Care este probabil cea mai faimoasă construcție lăsată în urmă de Imperiul Roman din exemplele de mai jos?",
+                "variante": ["A. Piramidele din Giza", "B. Colosseumul", "C. Zidul Chinezesc"],
+                "corect": 1
+            },
+            {
+                "intrebare": "Care a fost una dintre cele mai cunoscute tactici de blindaj a legiunilor romane?",
+                "variante": ["A. Cuva cu ulei fiert", "B. Asediul din Troia", "C. Formația țestoasă (Testudo)"],
+                "corect": 2
+            }
+        ],
+        "recenzii": [
+            { "utilizator": "Student", "stele": 5, "mesaj": "O lecție cu adevărat sclipitoare!" }
+        ]
+    },
+    {
+        "id": "evul-mediu",
+        "titlu": "Cavalerii Medievali",
+        "descriere": "Cum arăta viața în castelele fortificate, pe câmpul de luptă și respectarea riguroasă a codului de onoare?",
+        "continut": [
+            {
+                "text": "Evul Mediu a fost perioada castelelor fortificate, a cavalerilor în armură impunătoare, dar și a numeroaselor războaie purtate în numele suveranilor. Apogeul feudalismului a adus în centrul societății figura cavalerului, un războinic montat care oferea protecție militară unui lord feudal în schimbul pământului (feudului).",
+                "imagini": ["/images/cavaler_medieval.webp"]
+            },
+            {
+                "text": "Antrenamentul pentru a deveni cavaler nu era deloc ușor și începea adesea din copilărie, de la vârsta de 7 ani, sub titlul de paj. Câțiva ani mai târziu devenea scutier, un companion care învăța arta mânuirii armelor și întreținerii armurilor pe câmpul de luptă direct de la cavalerul mentor. Fiecare cavaler slujea unui lord și respecta un cod de onoare strict numit cavalerism.",
+                "imagini": ["/images/cavaler_medieval2.avif"]
+            },
+            {
+                "text": "Odată cu apariția armelor de foc și a tunurilor capabile să distrugă zidurile castelelor, infanteria a recâștigat teren în detrimentul cavaleriei grele, marcând asfințitul erei cavalerilor și zorii unui mod total nou de a purta războaie în pragul Renașterii.",
+                "imagini": ["/images/cavaler_medieval3.avif"]
+            }
+        ],
+        "status": "approved",
+        "autor": "admin@cronicar.ro",
+        "quiz": [
+            {
+                "intrebare": "Cum se numea codul de onoare respectat de cavalerii medievali?",
+                "variante": ["A. Bushido", "B. Omerta", "C. Cavalerism (Chivalry)"],
+                "corect": 2
+            }
+        ]
+    }
+]

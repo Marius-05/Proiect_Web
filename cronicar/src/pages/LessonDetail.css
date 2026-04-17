@@ -1,0 +1,213 @@
+/* src/pages/LessonDetail.css */
+.lesson-detail-container {
+  background-color: var(--card-bg);
+  padding: 3rem 4rem;
+  border-radius: var(--border-radius);
+  box-shadow: 0 10px 40px rgba(0,0,0,0.6);
+  border: 1px solid #333;
+}
+
+.lesson-detail-title {
+  color: var(--primary-color);
+  font-size: 2.5rem;
+  text-shadow: 0 2px 10px rgba(245, 197, 24, 0.2);
+  margin-bottom: 2rem;
+  border-bottom: 1px solid #333;
+  padding-bottom: 1rem;
+}
+
+.lesson-detail-text {
+  font-size: 1.15rem;
+  line-height: 1.8;
+  color: #ccc;
+  margin-bottom: 1rem;
+  text-align: justify;
+}
+
+.lesson-slide-viewer {
+  display: flex;
+  flex-direction: column;
+  margin-bottom: 2rem;
+}
+
+.slide-content {
+  min-height: 250px; 
+  animation: fadeInSlide 0.4s ease-out forwards;
+}
+
+@keyframes fadeInSlide {
+  from { opacity: 0; transform: translateY(15px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+.slide-controls {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-top: 1rem;
+  padding-top: 1.5rem;
+  border-top: 1px solid #333;
+}
+
+.btn-slide {
+  background-color: transparent;
+  color: var(--primary-color);
+  border: 1px solid var(--primary-color);
+  padding: 0.8rem 1.5rem;
+  width: auto;
+  border-radius: 6px;
+  font-weight: 600;
+  transition: var(--transition);
+}
+
+.btn-slide:hover:not(:disabled) {
+  background-color: var(--primary-color);
+  color: #111;
+  transform: translateY(-2px);
+  box-shadow: 0 5px 15px rgba(245, 197, 24, 0.2);
+}
+
+.btn-slide-disabled {
+  opacity: 0.3;
+  cursor: not-allowed;
+  border-color: #555;
+  color: #888;
+}
+
+.slide-indicator {
+  font-family: 'Cinzel', serif;
+  color: #aaa;
+  letter-spacing: 1px;
+  font-size: 1.1rem;
+}
+
+.gallery-title {
+  color: var(--text-main);
+  margin-top: 2rem;
+  margin-bottom: 1.5rem;
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.lesson-gallery {
+  display: flex;
+  gap: 1.5rem;
+  overflow-x: auto;
+  padding-bottom: 1.5rem;
+  scrollbar-width: thin;
+  scrollbar-color: var(--primary-color) #222;
+}
+
+.lesson-gallery::-webkit-scrollbar {
+  height: 8px;
+}
+
+.lesson-gallery::-webkit-scrollbar-track {
+  background: #222;
+  border-radius: 4px;
+}
+
+.lesson-gallery::-webkit-scrollbar-thumb {
+  background-color: var(--primary-color);
+  border-radius: 4px;
+}
+
+.lesson-gallery-img {
+  width: 400px;
+  height: 250px;
+  object-fit: cover;
+  border-radius: var(--border-radius);
+  border: 2px solid #555;
+  transition: var(--transition);
+  flex-shrink: 0;
+}
+
+.lesson-gallery-img:hover {
+  transform: scale(1.03);
+  border-color: var(--primary-color);
+  box-shadow: 0 8px 25px rgba(245, 197, 24, 0.2);
+}
+
+.btn-quiz {
+  background-color: var(--primary-color);
+  font-size: 1.25rem;
+  padding: 1.2rem 3rem;
+  color: #111;
+  font-weight: 700;
+  text-transform: uppercase;
+  margin-top: 3rem;
+}
+
+.error-text {
+  color: #e74c3c;
+  font-weight: 500;
+}
+
+/* bara de progres */
+.progress-bar-wrapper {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  margin-bottom: 2rem;
+}
+
+.progress-bar-track {
+  flex: 1;
+  height: 8px;
+  background-color: #2a2a2a;
+  border-radius: 999px;
+  overflow: hidden;
+  border: 1px solid #333;
+}
+
+.progress-bar-fill {
+  height: 100%;
+  background: linear-gradient(90deg, var(--primary-color), #f39c12);
+  border-radius: 999px;
+  transition: width 0.5s cubic-bezier(0.4, 0, 0.2, 1);
+  box-shadow: 0 0 10px rgba(245, 197, 24, 0.4);
+}
+
+.progress-bar-label {
+  color: var(--primary-color);
+  font-size: 0.85rem;
+  font-weight: 600;
+  white-space: nowrap;
+  min-width: 70px;
+  text-align: right;
+}
+
+/* responsive */
+@media (max-width: 768px) {
+  .lesson-detail-container {
+    padding: 1.5rem 1rem;
+  }
+  
+  .lesson-detail-title {
+    font-size: 1.8rem;
+  }
+  
+  .slide-controls {
+    flex-direction: column;
+    gap: 1rem;
+  }
+  
+  .slide-indicator {
+    order: -1;
+    margin-bottom: 0.5rem;
+  }
+  
+  .btn-slide {
+    width: 100%;
+  }
+
+  .lesson-gallery-img {
+    width: 260px;
+    height: 180px;
+  }
+  
+  .reviews-grid {
+    grid-template-columns: 1fr !important;
+  }
+}

@@ -1,0 +1,138 @@
+/* src/pages/Contact.css */
+.contact-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  margin-top: 2rem;
+}
+
+.contact-card {
+  display: flex;
+  flex-direction: row;
+  background-color: var(--card-bg);
+  padding: 3rem;
+  border-radius: var(--border-radius);
+  box-shadow: 0 10px 40px rgba(0,0,0,0.5);
+  border: 1px solid #333;
+  width: 100%;
+  max-width: 1100px;
+  gap: 4rem;
+}
+
+.contact-info, .form-map-container {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+}
+
+.contact-info-title {
+  color: var(--primary-color);
+  font-size: 1.5rem;
+  margin-bottom: 0.5rem;
+}
+
+.contact-item {
+  display: flex;
+  gap: 1rem;
+  margin-bottom: 1.5rem;
+  align-items: flex-start;
+}
+
+.contact-icon {
+  font-size: 1.5rem;
+  margin-top: 2px;
+}
+
+.social-icon {
+  text-decoration: none;
+  font-weight: 500;
+  padding: 0.5rem 1rem;
+  border-radius: 4px;
+  background-color: #1a1a1a;
+  color: #fff;
+  border: 1px solid #333;
+  transition: var(--transition);
+}
+
+.social-icon:hover {
+  background-color: var(--primary-color);
+  color: #111;
+  transform: translateY(-2px);
+}
+
+.contact-form-mock button:hover {
+  background-color: var(--primary-color);
+  color: #111;
+  border-color: var(--primary-color);
+}
+
+.map-box {
+  position: relative;
+  width: 100%;
+  height: 250px;
+  border-radius: 8px;
+  overflow: hidden;
+  border: 2px solid #333;
+  transition: var(--transition);
+}
+
+.map-box:hover {
+  border-color: var(--primary-color);
+  box-shadow: 0 0 15px rgba(245, 197, 24, 0.3);
+}
+
+.map-image {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.5s ease;
+}
+
+.map-box:hover .map-image {
+  transform: scale(1.05);
+}
+
+.map-overlay {
+  position: absolute;
+  top: 0; left: 0; width: 100%; height: 100%;
+  background: rgba(0,0,0,0.6);
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  opacity: 0;
+  transition: opacity 0.3s ease;
+}
+
+.map-box:hover .map-overlay {
+  opacity: 1;
+}
+
+.pin-icon {
+  font-size: 2.5rem;
+  margin-bottom: 0.5rem;
+  animation: bounce 2s infinite;
+}
+
+@keyframes bounce {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(-10px); }
+}
+
+.btn-maps {
+  background-color: transparent;
+  color: var(--primary-color);
+  border: 1px solid var(--primary-color);
+  padding: 0.6rem 1.2rem;
+  text-transform: uppercase;
+  font-weight: 600;
+  font-size: 0.85rem;
+}
+
+/* responsive */
+@media (max-width: 900px) {
+  .contact-card {
+    flex-direction: column;
+    padding: 2rem;
+  }
+}

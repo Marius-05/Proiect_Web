@@ -1,0 +1,43 @@
+[
+  {
+    "nume": "Administrator",
+    "email": "admin@cronicar.ro",
+    "parola": "admin123",
+    "role": "admin"
+  },
+  {
+    "nume": "Profesor",
+    "email": "profesor@cronicar.ro",
+    "parola": "prof123",
+    "role": "profesor"
+  },
+  {
+    "nume": "Student",
+    "email": "student@cronicar.ro",
+    "parola": "student123",
+    "role": "normal",
+    "puncte": 10,
+    "monezi": 0,
+    "istoricTeste": [
+      { 
+        "id": 1, 
+        "lectie": "Imperiul Roman", 
+        "data": "Astăzi", 
+        "scor": "10/10", 
+        "icon": "🥇",
+        "recenzie": {
+           "stele": 5,
+           "mesaj": "O lecție cu adevărat sclipitoare!"
+        }
+      }
+    ]
+  },
+  {
+    "nume": "Student2",
+    "email": "student2@cronicar.ro",
+    "parola": "student123",
+    "role": "normal",
+    "puncte": 0,
+    "monezi": 0
+  }
+]
